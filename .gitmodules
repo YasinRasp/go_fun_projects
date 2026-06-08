@@ -1,0 +1,6 @@
+[submodule "simple_text_formatter_tool"]
+	path = simple_text_formatter_tool
+	url = https://github.com/YasinRasp/simple_text_formatter_tool.git
+[submodule "go_todolist"]
+	path = go_todolist
+	url = https://github.com/YasinRasp/go_todolist.git
